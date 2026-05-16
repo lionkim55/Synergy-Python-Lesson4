@@ -2,9 +2,9 @@
 a = float(input("Введите сторону a: "))
 b = float(input("Введите сторону b: "))
 
-square = a * b
+S = a * b
 
-perimeter = 2 * (a + b)
+P = 2 * (a + b)
 
-print("Площадь:", square)
-print("Периметр:", perimeter)
+print("Площадь:", S)
+print("Периметр:", P)
